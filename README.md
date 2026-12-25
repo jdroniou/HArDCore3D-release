@@ -1,4 +1,11 @@
-# HArDCore3D
+# HArDCore3D [discontinued]
+
+@@@@<br>
+_**HArDCore is now discontinued, and replaced by <a href="https://quickpem.org">QuickPEM++</a>, a DSEL (domain-specific embedded language) for implementing polytopal methods in C++. QuickPEM++ is both more efficient and more versatile than HArDCore, thanks to improved algorithms and a high-level syntax that mimics the mathematical expressions of polytopal methods.**_
+<br>
+@@@@
+
+
 HArD::Core3D (Hybrid Arbitrary Degree::Core 3D) - Library to implement schemes with face and cell polynomial unknowns on 3D generic meshes.
 
 This is the 3D version of the HArD::Core library (https://github.com/jdroniou/HArDCore). This repository only contains a minimal number of meshes families, others can be found at https://imag.umontpellier.fr/~droniou/hcore-meshes/3D/ . The documentation for the library is at https://jdroniou.github.io/HArDCore3D-release/
